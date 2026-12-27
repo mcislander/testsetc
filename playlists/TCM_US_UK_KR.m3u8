@@ -3,8 +3,6 @@
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 group-title="TCM",TCM East
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 group-title="US" tvg-id="3ABNLatino.us@SD",3ABN Latino (1080p)
-http://138.59.177.78:9999/play/a0a3/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="6WiseTv.us@SD",6 Wise Tv (720p)
 https://edge.enhdtv.com/8150/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="6WiseTv.us@SD",6 Wise Tv (720p)
@@ -31,26 +29,6 @@ http://170.83.16.50/AeE/index.m3u8
 https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ABC.us@East",ABC (720p)
 http://23.237.104.27:8080/USA_ABC/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ABHPTV.us@HD",ABHP TV (480p)
-https://vietprocast.app/hls/abhp/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ABNAfghanistan.us@SD",ABN Afghanistan (540p)
-https://mediaserver.abnvideos.com/streams/abnafghanistan.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ABNAfrica.us@SD",ABN Africa (480p)
-https://mediaserver.abnvideos.com/streams/abnafrica.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ABNBibleMoviesChannel.us@SD",ABN Bible Movies (720p)
-https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ABNChina.us@SD",ABN China (720p)
-https://mediaserver.abnvideos.com/streams/abnchina.m3u8
-#EXTINF:-1 group-title="US" tvg-id="",ABN Freedom of Speech
-https://mediaserver.abnvideos.com/streams/freedom_of_speech.m3u8
-#EXTINF:-1 group-title="US" tvg-id="",ABN I AM
-https://mediaserver.abnvideos.com/streams/i_am_.m3u8
-#EXTINF:-1 group-title="US" tvg-id="",ABN Son of God
-https://mediaserver.abnvideos.com/streams/son_of_god_.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ABNTVIndia.us@SD",ABN TV India (540p)
-https://mediaserver.abnvideos.com/streams/abntvindia.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ABNUrdu.us@SD",ABN Urdu (540p)
-https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ACCNetwork.us@SD",ACC Network (1080p)
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ACCNetwork.us@SD",ACC Network (720p)
@@ -85,46 +63,6 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch2/video.m3u8
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch3/video.m3u8
 #EXTINF:-1 group-title="US" tvg-id="AKCTV.us@SD",AKC TV (1080p)
 https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AKCTV.us@SD",AKC TV (1080p)
-https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AKCTVMeettheBreeds.us@SD",AKC TV Meet The Breeds (1080p)
-https://install.akctvcontrol.com/speed/broadcast/139/desktop-playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AKCTVPuppies.us@SD",AKC TV Puppies 24/7 (1080p)
-https://install.akctvcontrol.com/speed/broadcast/140/desktop-playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlHorreyaTV.us@SD",Al Horreya TV (1080p)
-http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlHorreyaTV.us@SD",Al Horreya TV (720p)
-http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlFadyTV.us@SD",Al-Fady TV (1080p) [Not 24/7]
-https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlMahdiTV.us@SD",Al-MahdiTV (1080p)
-https://iptv.almahditv.com/almahditv/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlientoVision.us@SD",Aliento Vision (720p) [Not 24/7]
-https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkalemaTV.us@SD",Alkalema TV (1080p)
-https://ca1.buximedia.com/coa/alkalema/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkarmaTVAustralia.us@SD",Alkarma TV Australia (1080p)
-https://5a8308add0b31.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkarmaTVAustralia.us@SD",Alkarma TV Australia (1080p) [Not 24/7]
-https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkarmaTVFamily.us@SD",Alkarma TV Family (1080p) [Not 24/7]
-https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkarmaTVMiddleEast.us@SD",Alkarma TV Middle East (1080p) [Not 24/7]
-https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkarmaTVNorthAmericaCanada.us@SD",Alkarma TV North America & Canada (1080p) [Not 24/7]
-https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmana1.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkarmaTVPraise.us@SD",Alkarma TV Praise (720p) [Not 24/7]
-https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkarmaTVTalmazaDiscipleship.us@SD",Alkarma TV Talmaza (Discipleship) (1080p) [Not 24/7]
-https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlkarmaTVYouthEnglish.us@SD",Alkarma TV Youth & English (1080p) [Not 24/7]
-https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlmagdTVMiddleEast.us@SD",Almagd TV Middle East (1080p) [Not 24/7]
-https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AlmagdTVNorthAmerica.us@SD",Almagd TV North America (1080p)
-https://5aafcc5de91f1.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="AmazingFactsTV.us@SD",Amazing Facts TV (1080p)
-https://hlspackager.akamaized.net/live/DB/AMAZING_FACTS/HLS/AMAZING_FACTS.m3u8
 #EXTINF:-1 group-title="US" tvg-id="AMCenEspanol.us@SD",AMC en Espanol (1080p) [Geo-blocked]
 https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="AMCLatinAmerica.us@Panregional",AMC Latin America (1080p)
@@ -237,16 +175,6 @@ http://50.7.120.34:8080/AXN_WHITE/index.m3u8
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a
 #EXTINF:-1 group-title="US" tvg-id="AXSTV.us@SD",AXS TV (576p)
 https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BabyFirst.us@US",BabyFirst (720p)
-https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BabyFirst.us@Spanish",BabyFirst Spanish (1080p)
-http://168.196.127.137:6001/play/a06j/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BabyFirst.us@Spanish",BabyFirst Spanish (1080p)
-http://186.33.57.100:8000/play/a1i2/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BabyFirst.us@Spanish",BabyFirst Spanish (720p)
-http://168.228.44.241:9997/play/a07u/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BabyFirst.us@Spanish",BabyFirst Spanish (480p)
-http://181.78.106.127:5000/play/a0sa/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="BarkTV.us@SD",Bark TV (1080p)
 https://bbb-barkt-streamstak.otteravision.com/bbb/barkt/barkt.m3u8
 #EXTINF:-1 group-title="US" tvg-id="BATVEducationalChannel.us@SD",BATV Educational Channel (1080p)
@@ -339,14 +267,6 @@ https://livestream.telvue.com/belmontmedia4/f7b44cfafd5c52223d5498196c8a2e7b.sdp
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Boomerang.us@SD",Boomerang (720p) [Geo-blocked]
 http://212.5.144.156:8080/boomerang/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BotflixKids.us@HD",Botflix Kids (1080p)
-https://hls.botflix.tv/kids/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BotflixNewsNetwork.us@HD",Botflix News Network (1080p)
-https://hls.botflix.tv/bnn/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BotflixRadioo.us@HD",Botflix Radioo (1080p)
-https://hls.botflix.tv/radioo/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="BotflixTV.us@HD",Botflix TV (1080p)
-https://hls.botflix.tv/tv/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Bounce.us@SD",Bounce (720p)
 http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="BounceXL.us@SD",Bounce XL (1080p)
@@ -430,12 +350,6 @@ https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="CatholicTV.us@SD",Catholic TV (1080p)
 https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
-#EXTINF:-1 group-title="US" tvg-id="CBNEspanol.us@SD",CBN Espanol (1080p)
-https://fastly.live.brightcove.com/6383462549112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgzNDYyNTQ5MTEyIn0.g04lznsvgqgIXQt2ZH0H_tWtIeTsMgGjVORsjOJ0T6U/playlist-hls.m3u8
-#EXTINF:-1 group-title="US" tvg-id="CBNFamily.us@SD",CBN Family (1080p)
-https://fastly.live.brightcove.com/6380399588112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk5NTg4MTEyIn0.LYfIeObmX4AEStY_xCnPZwMJHXgOAPFMTKfztq-9F8U/playlist-hls.m3u8
-#EXTINF:-1 group-title="US" tvg-id="CBNNews.us@SD",CBN News Channel (1080p)
-https://fastly.live.brightcove.com/6380396819112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk2ODE5MTEyIn0.GDYp4IWtzwPkupEWeeOavnioVknO-Ev3UGlHvM1rE6I/playlist-hls.m3u8
 #EXTINF:-1 group-title="US" tvg-id="CBSNewsLosAngeles.us@SD",CBS News Los Angeles
 https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec14-fe53-469b-bc85-677ed0b245f4:ATL/variant/344ab3b460bc514714f94805d600b130/bandwidth/2121247.m3u8
 #EXTINF:-1 group-title="US" tvg-id="CBSSportsGolazoNetwork.us@SD",CBS Sports Golazo Network (720p)
@@ -458,12 +372,6 @@ https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ChefRocShow.us@SD",Chef Roc Show (720p) [Not 24/7]
 https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ChristianYouthChannelCYC.us@SD",Christian Youth Channel (CYC) (1080p)
-http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ChristianYouthChannelCYC.us@SD",Christian Youth Channel (CYC) (1080p)
-http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ChristianYouthChannelCYC.us@SD",Christian Youth Channel CYC (1080p)
-https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8
 #EXTINF:-1 group-title="US" tvg-id="CineFamiliar.us@SD",Cine Familiar (1080p)
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="CineHispano.us@SD",Cine Hispano (1080p)
@@ -490,8 +398,6 @@ https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="CinePride.us@SD",CinePride (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223
-#EXTINF:-1 group-title="US" tvg-id="CityofMonroeGovernmentChannel.us@SD",City of Monroe Government Channel (1280p)
-https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ClassicArtsShowcase.us@SD",Classic Arts Showcase (720p)
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ClassicCinema.us@SD",Classic Cinema (240p) [Not 24/7]
@@ -677,12 +583,6 @@ http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 https://stream.diyatvinc.com/diya.m3u8
 #EXTINF:-1 group-title="US" tvg-id="DocumentaryPlus.us@US",Documentary+ (1080p)
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="DrGeneScott.us@SD",Dr. Gene Scott (1080p)
-https://wescottcc.piksel.tech/hls/live/2041478/adp/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="DrGeneScott.us@SD",Dr. Gene Scott (480p)
-https://wescottcc.piksel.tech/Manifest/UTB-NetworkStream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="DraftKingsNetwork.us@SD",DraftKings Network (1080p)
-https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
 #EXTINF:-1 group-title="US" tvg-id="DreamWorksChannelAsia.us@SD",DreamWorks Channel Asia (1080p)
 https://cdn12.178.indevs.in/163189/dreamworks
 #EXTINF:-1 group-title="US" tvg-id="DreamWorksChannelLatinAmerica.us@SD",DreamWorks Channel Latin America (1080p)
@@ -697,8 +597,6 @@ http://38.187.7.252:8000/play/a03d/index.m3u8
 http://15.204.146.163:8002/play/a00g/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="DSports.us@Panregional",DSports
 http://45.186.254.75:8000/play/a0en/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="DuckHuntingTV.us@SD",Duck Hunting TV (1080p)
-https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 #EXTINF:-1 group-title="US" tvg-id="DungeonTV.us@SD",Dungeon TV (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
 #EXTINF:-1 group-title="US" tvg-id="E.us@East",E! (1080p)
@@ -764,12 +662,6 @@ https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ESPNU.us@HD",ESPNU HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="",Everyday Refresh (720p)
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc6us/master.m3u8
-#EXTINF:-1 group-title="US" tvg-id="EWTN.us@AfricaAsia",EWTN Africa-Asia (576p)
-https://mumt05.tangotv.in/87NeALx2EWTN/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="EWTN.us@AfricaAsia",EWTN Africa-Asia (576p)
-https://samitaorigin.tangotv.in/EWTN/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="EWTN.us@LatinAmerica",EWTN Latin America (1080p)
 http://38.250.174.39:8199/play/a02y/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="EWTN.us@LatinAmerica",EWTN Latin America (576p)
@@ -778,18 +670,6 @@ http://186.33.57.100:8000/play/a20k/index.m3u8
 http://45.167.1.138:8000/play/a01m
 #EXTINF:-1 group-title="US" tvg-id="ExtremaTV.us@SD",Extrema TV (720p)
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FairgroundAICreatorTV.us@SD",Fairground AI Creator TV (1080p)
-https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FaithTV.us@SD",Faith TV (1080p)
-https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FanDuelTV.us@SD",FanDuel TV (720p)
-http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FashionFinds.us@SD",Fashion Finds (720p)
-https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FGTV.us@SD",FGTV
-https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FierroaFondoTV.us@SD",Fierro a Fondo TV (1080p)
-http://45.70.201.81:8000/play/a00x/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="FilmRiseClassicTV.us@SD",FilmRise Classic TV (720p)
 https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
 #EXTINF:-1 group-title="US" tvg-id="FINTECHTV.us@HD",FINTECH.TV (1080p)
@@ -816,10 +696,6 @@ http://168.196.127.137:6001/play/a09v/index.m3u8
 https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Fox.us@East",Fox (1080p)
 http://23.237.104.27:8080/USA_FOX/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FoxBusinessNetwork.us@SD",Fox Business Network (576p)
-https://tvsen6.aynaott.com/foxbusiness/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FoxBusinessNetwork.us@SD",Fox Business Network (480p)
-https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
 #EXTINF:-1 group-title="US" tvg-id="FoxNewsChannel.us@SD",Fox News Channel
 #EXTVLCOPT:http-referrer=https://usnewson.com
 https://p14.usnlive.com/stream/foxnews.m3u8
@@ -837,18 +713,10 @@ https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-o
 https://247wlive.foxweather.com/stream/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Fox.us@West",Fox West (720p)
 http://stream.cammonitorplus.net/1799/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FreeSpeechTV.us@SD",Free Speech TV (720p)
-https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FreeStuff.us@SD",Free Stuff (576p) [Not 24/7]
-https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Freeform.us@West",Freeform West (480p)
 http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="FrightFlix.us@SD",FrightFlix (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
-#EXTINF:-1 group-title="US" tvg-id="FTFSports.us@SD",FTF Sports (720p)
-https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
-#EXTINF:-1 group-title="US" tvg-id="FTFSports.us@SD",FTF Sports (720p)
-https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8
 #EXTINF:-1 group-title="US" tvg-id="FuboSportsNetwork.us@HD",Fubo Sports Network HD (1080p)
 http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test
 #EXTINF:-1 group-title="US" tvg-id="FunRoads.us@SD",Fun Roads (720p)
@@ -890,52 +758,8 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/galawest/galawest.isml/hls/
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2230
 #EXTINF:-1 group-title="US" tvg-id="GameShowNetwork.us@East",Game Show Network (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GanjeHozourTV.us@SD",Ganj e Hozour TV (1080p)
-https://media.parvizshahbazi.com/ganjehozour/Main_tv/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GlobalBuddhistNetwork.us@SD",GBN Global Buddhist Network (1080p)
-https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/us/gbnus.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GemShoppingNetwork.us@SD",Gem Shopping Network (720p)
-https://amg01460-gemshoppingnetw-gem-ono-x662c.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GenesisScienceNetwork.us@SD",Genesis Science Network (720p)
-https://2-fss-1.streamhoster.com/pl_122/amlst:206018-2645902/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GiggleMug.us@SD",Giggle Mug (576p)
-https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GiggleMug.us@SD",Giggle Mug (576p)
-https://tvsen6.aynaott.com/ytv/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GillettePublicAccessTelevisionChannel189.us@SD",Gillette Public Access Television Channel 189
-https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GillettePublicAccessTelevisionChannel190.us@SD",Gillette Public Access Television Channel 190
-https://securestream11.champds.com/LIVE/GilletteWYLIVE/GilletteWYLIVE.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GillettePublicAccessTelevisionChannel192.us@SD",Gillette Public Access Television Channel 192
-https://securestream11.champds.com/LIVE/GilletteWYLIVE2/GilletteWYLIVE2.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GCNAmerica.us@SD",Global Christian Network America (GCN) (720p)
-http://liveen24-manminglobal3.ktcdn.co.kr/liveen24/gcnus_1300k.stream/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GlobalFashionChannel.us@SD",Global Fashion Channel (1080p)
-https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GlobalWorldTV.us@SD",GlobalWorldTV (720p)
-https://media.streambrothers.com:1936/8052/8052/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GMTV.us@SD",GMTV (1080p)
-https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
-#EXTINF:-1 group-title="US" tvg-id="",Golden Boy (1080p)
-https://goldenboy.duckhunting.playout.vju.tv/DuckhuntingTV_GoldenBoy/main.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Golden.mx@Panregional",Golden TV (240p) [Not 24/7]
 https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GolfChannel.us@SD",Golf Channel (1080p)
-http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GolfChannel.us@SD",Golf Channel (576p)
-https://tvsen6.aynaott.com/golfchannel/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GolfChannelLatinAmerica.us@SD",Golf Channel Latin America (1080p)
-http://15.204.246.24:8080/GolfChannelHD/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GolfChannelLatinAmerica.us@SD",Golf Channel Latin America (1080p)
-http://72.1.184.5:8089/play/a0cw/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GolfChannelLatinAmerica.us@SD",Golf Channel Latin America (720p)
-http://143.14.178.35/TCM-HD/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GoodLife45.us@SD",GoodLife 45 (720p) [Not 24/7]
-https://2-fss-2.streamhoster.com/pl_118/201450-1248872-1/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GospelTruthTV.us@SD",Gospel Truth TV (1080p)
-https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/manifest.m3u8
-#EXTINF:-1 group-title="US" tvg-id="GreaterLoveTV.us@SD",Greater Love TV (720p)
-https://rpn.bozztv.com/dvrfl04/itv04019/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="GritXtra.us@SD",Grit Xtra (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-gritxtra-tablo/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="HallmarkChannel.us@East",Hallmark Channel (1080p)
@@ -986,28 +810,12 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8
 http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 group-title="US" tvg-id="HBOPlusLatinAmerica.us@SD",HBO+ Latin America (720p) [Geo-blocked]
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HCTVEducationalAccessChannel.us@SD",HCTV Educational Access Channel
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HCTVGovernmentChannel.us@SD",HCTV Government Channel
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HCTVPublicAccessChannel.us@SD",HCTV Public Access Channel
-https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Heartland.us@Eastern",Heartland (720p)
 https://2-fss-2.streamhoster.com/pl_120/201950-2724904-1/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Heartland.us@Eastern",Heartland (720p) [Geo-blocked]
 https://freecast-lukentvlive.vgcdn.net/out/v1/ef4c45af299c46aaabc3f8713f92f163/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Heartland.us@Eastern",Heartland (720p) [Geo-blocked]
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HGTVArabia.us@SD",HGTV Arabia (1080p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HGTVAsia.us@SD",HGTV Asia (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=99
-#EXTINF:-1 group-title="US" tvg-id="HGTVLatinAmerica.us@Panregional",HGTV Latin America (1080p)
-http://38.87.224.19:2220/play/a01p/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HGTVLatinAmerica.us@Panregional",HGTV Latin America (1080p)
-http://38.250.174.39:8199/play/a02w/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HGTVLatinAmerica.us@Panregional",HGTV Latin America (720p)
-https://streaming.onnethn.com/HGTV/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="HighVisionTV.us@SD",High Vision (1080p) [Not 24/7]
 https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="HisGloryTV.us@SD",His Glory TV (1080p)
@@ -1042,22 +850,6 @@ http://23.237.104.106:8080/USA_HLN/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="HMIPROMZNEWS.us@SD",HMI PROMZ NEWS (720p)
 https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HolaTVLatinAmerica.us@SD",Hola! TV Latin America (1080p)
-http://15.204.246.24:8080/HOLATVHD/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HolaTVLatinAmerica.us@SD",Hola! TV Latin America (1080p)
-http://168.196.127.137:6001/play/a03q/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HolaTVLatinAmerica.us@Panregional",Hola! TV Latin America (720p)
-https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HollyWire.us@SD",HollyWire (720p)
-https://bozztv.com/hwotta/playlist/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HopeChannelInterAmerica.us@SD",Hope Channel Inter-America (1080p)
-https://jstre.am/live/jsl:EC0Mq0i6HJU.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HopeChannelInterAmericaEnglish.us@SD",Hope Channel Inter-America English (1080p)
-https://jstre.am/live/jsl:UP9KAdlVrm8.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HopeChannelInternational.us@SD",Hope Channel International (1080p)
-https://jstre.am/live/jsl:cZXINbwrFj6.m3u8
-#EXTINF:-1 group-title="US" tvg-id="HopeChannelNorthAmerica.us@SD",Hope Channel North America (1080p)
-https://jstre.am/live/jsl:0sUSK6VA7GT.m3u8
 #EXTINF:-1 group-title="US" tvg-id="HorizonsWild.us@SD",Horizons Wild (1080p)
 http://190.60.41.52:25000/play/a05m/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="HSN.us@East",HSN (720p)
@@ -1078,12 +870,6 @@ http://23.237.104.106:8080/USA_IFC/index.m3u8
 https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="IntheKitchen.us@SD",In the kitchen (720p)
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
-#EXTINF:-1 group-title="US" tvg-id="",InfoWars The Alex Jones Show (1080p)
-https://freespeech.akamaized.net/hls/live/2024573/live2/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="",InfoWars The American Journal (1080p)
-https://freespeech.akamaized.net/hls/live/2016873/live3/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="",InfoWars War Room With Owen Shroyer (1080p)
-https://freespeech.akamaized.net/hls/live/2024574/live4/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="InvestigationDiscovery.us@East",Investigation Discovery (1080p) [Geo-blocked]
 http://212.5.144.156:8080/id/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="InvestigationDiscoveryEurope.us@SD",Investigation Discovery Europe (1080p)
@@ -1098,28 +884,12 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo
 http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="IONTV.us@East",ION TV (720p)
 http://23.237.104.106:8080/USA_ION/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="IranNationalRevolutionTV.us@HD",Iran National Revolution TV
-https://hls.irannrtv.live/hls/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ItIsWrittenTV.us@SD",It Is Written TV (1080p)
-https://itiswrittentv.akamaized.net/xR8gyATuHMVx69u9G79DXnpNRL/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ItsSupernaturalNetwork.us@SD",It's Supernatural! Network (1080p)
 https://content.uplynk.com/channel/b880a791bf95426d917a509e0c44796a.m3u8
 #EXTINF:-1 group-title="US" tvg-id="JBS.us@SD",JBS (720p)
 https://rpn3.bozztv.com/jbstv-srt/srt-push/jbstv/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="JewelryTV.us@SD",Jewelry Television (720p)
-https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
-#EXTINF:-1 group-title="US" tvg-id="",Jewelry Television Espanol (720p)
-https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/72b5a55e4c35445f9e742871aa0aefa2/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="JewelryTV2.us@SD",Jewelry TV 2 (720p)
-https://cdn.jwplayer.com/live/broadcast/0rrJ3kkM.m3u8
-#EXTINF:-1 group-title="US" tvg-id="JewishLifeTelevision.us@SD",Jewish Life Television (1080p)
-https://jlt-jltv-strimm.otteravision.com/jlt/jltv/jltv.m3u8
-#EXTINF:-1 group-title="US" tvg-id="JusHindi.us@SD",Jus Hindi (1080p)
-http://103.154.3.101:5001/live/960.m3u8
 #EXTINF:-1 group-title="US" tvg-id="JusOne.us@SD",Jus One (1080p)
 http://103.154.3.101:5001/live/961.m3u8
-#EXTINF:-1 group-title="US" tvg-id="JusPunjabi.us@SD",Jus Punjabi (1080p)
-http://103.154.3.101:5001/live/959.m3u8
 #EXTINF:-1 group-title="US" tvg-id="JustforLaughsGags.us@SD",Just for Laughs Gags (1080p)
 https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8
 #EXTINF:-1 group-title="US" tvg-id="KajouTV.us@SD",Kajou TV (720p) [Not 24/7]
@@ -1156,8 +926,6 @@ https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_ch
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="AWEPlus.us@KPVMLD",KPVM AWE Plus (484p)
 https://2-fss-2.streamhoster.com/pl_120/206858-4404552-1/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="Newsmax2.us@KPVMLD",KPVM Newsmax 2 (484p)
-https://2-fss-2.streamhoster.com/pl_120/206858-4404556-1/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="KPVMLD251.us@HD",KPVM Prime TV25 (720p)
 https://2-fss-1.streamhoster.com/pl_122/206858-4405346-1/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="PBS.us@KQED",KQED-DT2 (1080p)
@@ -1200,24 +968,6 @@ https://streaming.onnethn.com/LIFETIME/index.m3u8
 http://23.237.104.27:8080/USA_LMN/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="LifevisionTV.us@SD",LifevisionTV (406p) [Not 24/7]
 https://tgn.bozztv.com/lifevision/lifevision/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="LLBNHisLight.us@SD",Lighting Lives Blessing Nations His Light (LLBN) (720p)
-https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="LLBNHisWord.us@SD",Lighting Lives Blessing Nations His Word (LLBN) (720p)
-https://brightstar-hisword-pull-secure.akamaized.net/brightstarhisword/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="SmartLifeStyleTV.us@SD",Lighting Lives Blessing Nations Smart Life Style TV (LLBN) (720p)
-https://brightstar-sls-pull-secure.akamaized.net/brightstarsls/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="LLBNTVArabic.us@SD",Lighting Lives Blessing Nations TV Arabic (LLBN) (480p)
-https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="LLBNTVChinese.us@SD",Lighting Lives Blessing Nations TV Chinese (LLBN) (480p)
-https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="LLBNTVKorean.us@SD",Lighting Lives Blessing Nations TV Korean (LLBN) (480p)
-https://brightstar-korean-pull-secure.akamaized.net/brightstarkorean/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="LLBNTVLatino.us@SD",Lighting Lives Blessing Nations TV Latino (LLBN) (480p)
-https://brightstar-latino-pull-secure.akamaized.net/brightstarlatino/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="LLBNTVRomanian.us@SD",Lighting Lives Blessing Nations TV Romanian (LLBN) (480p)
-https://brightstar-romanian-pull-secure.akamaized.net/brightstarromanian/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="LLBNTVSouthAsia.us@SD",Lighting Lives Blessing Nations TV South Asia (LLBN) (480p)
-https://brightstar-southasia-pull-secure.akamaized.net/brightstarsouthasia/stream.m3u8
 #EXTINF:-1 group-title="US" tvg-id="LindellTV.us@SD",Lindell TV (720p)
 https://rumble.com/live-hls/6v67mu/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="LindellTV.us@SD",Lindell TV
@@ -1301,26 +1051,12 @@ http://45.226.205.96:48000/play/a0f8/index.m3u8
 http://168.228.44.241:9999/play/a054/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="MiMusicaSalsa.us@SD",Mi Musica Salsa (1080p)
 http://38.134.250.110:8000/play/a02m/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="MilitaryHistory.us@SD",Military History (720p)
-#EXTVLCOPT:http-referrer=https://bhoomtv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2
-#EXTINF:-1 group-title="US" tvg-id="MinisterioLaVozDeUnRemanenteTV.us@SD",Ministerio La Voz De Un Remanente TV
-https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="MissionTV.us@SD",Mission TV (1080p) [Not 24/7]
-https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="MissionTV.us@SD",Mission TV (720p) [Not 24/7]
-http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="MLBNetwork.us@SD",MLB Network (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="MNT.us@WOIO",MNT WOIO (720p)
 https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8
 #EXTINF:-1 group-title="US" tvg-id="MohabatTV.us@SD",Mohabat TV (540p)
 http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="MonroeCommunityMediaEducationChannel.us@SD",Monroe Community Media Education Channel (1080p)
-https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8
-#EXTINF:-1 group-title="US" tvg-id="MonroeCommunityMediaPublicAccessChannel.us@SD",Monroe Community Media Public Access Channel (1080p)
-https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 group-title="US" tvg-id="MontgomeryChannel.us@SD",Montgomery Channel (1080p)
 https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Movies.us@SD",Movies! (480p)
@@ -1407,38 +1143,6 @@ https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8
 http://23.237.104.106:8080/USA_NESN/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="NESN.us@SD",NESN (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/nesn/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="News12PlusConnecticut.us@HD",News12+ Connecticut (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_CT_A1/index_new.m3u8
-#EXTINF:-1 group-title="US" tvg-id="News12PlusHudsonValley.us@HD",News12+ Hudson Valley (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8
-#EXTINF:-1 group-title="US" tvg-id="News12PlusLongIsland.us@HD",News12+ Long Island (1080p) [Geo-blocked]
-https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
-#EXTINF:-1 group-title="US" tvg-id="News12PlusLongIsland.us@HD",News12+ Long Island (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_LI_A1/index_new.m3u8
-#EXTINF:-1 group-title="US" tvg-id="News12PlusNewJersey.us@HD",News12+ New Jersey (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8
-#EXTINF:-1 group-title="US" tvg-id="News12PlusNewYork.us@HD",News12+ New York (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8
-#EXTINF:-1 group-title="US" tvg-id="News12Bronx.us@SD",News12 Bronx (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https
-#EXTINF:-1 group-title="US" tvg-id="News12Brooklyn.us@SD",News12 Brooklyn (720p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https
-#EXTINF:-1 group-title="US" tvg-id="News12Conneticut.us@SD",News12 Conneticut (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https
-#EXTINF:-1 group-title="US" tvg-id="News12HudsonValley.us@SD",News12 Hudson Valley (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https
-#EXTINF:-1 group-title="US" tvg-id="News12LongIsland.us@SD",News12 Long Island (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https
-#EXTINF:-1 group-title="US" tvg-id="News12NewJersey.us@SD",News12 New Jersey (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https
-#EXTINF:-1 group-title="US" tvg-id="News12Westchester.us@SD",News12 Westchester (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https
-#EXTINF:-1 group-title="US" tvg-id="Newsmax2.us@SD",Newsmax 2 (720p)
-https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="NewsmaxSpanish.us@SD",Newsmax Spanish (1080p)
-https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="NewsmaxTV.us@SD",Newsmax TV (720p)
-https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="Newsy.us@SD",Newsy (1080p)
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="NFLNetwork.us@SD",NFL Network (1080p)
@@ -1515,12 +1219,6 @@ https://a-cdn.herringnetwork.com/affiliate/oane/playlist.m3u8
 https://2-fss-2.streamhoster.com/pl_118/206858-4404458-1/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="OCNTV.us@SD",OCN TV
 https://5d12bc59c4748.streamlock.net/redirect/ocnbroadcasting.com/ocnbroadcasting2?type=m3u8
-#EXTINF:-1 group-title="US" tvg-id="OneAmericaNewsNetwork.us@SD",One America News Network (720p)
-http://23.237.104.106:8080/USA_OAN/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="OneAmericaNewsNetwork.us@SD",One America News Network
-#EXTVLCOPT:http-referrer=https://usnewson.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://p14.usnlive.com/stream/oann.m3u8
 #EXTINF:-1 group-title="US" tvg-id="OnTV4U.us@SD",OnTV4U (1080p)
 https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="OutdoorChannel.us@HD",Outdoor Channel HD (720p)
@@ -1550,16 +1248,6 @@ https://streaming.onnethn.com/PASIONES/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="PasionesLatinAmerica.us@SD",Pasiones Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/pasiones/chunks.m3u8
-#EXTINF:-1 group-title="US" tvg-id="PayamJavanTV.us@SD",Payam Javan TV (720p) [Not 24/7]
-https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="PayameAfghanTV.us@SD",Payam-e-Afghan TV (480p) [Not 24/7]
-https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8
-#EXTINF:-1 group-title="US" tvg-id="PayameArameshTV.us@SD",Payame Aramesh TV (720p)
-https://hls.keshishhamid.live/hls/stream.m3u8
-#EXTINF:-1 group-title="US" tvg-id="PayvandTV.us@SD",Payvand TV (720p)
-https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="PayvandTV.us@SD",Payvand TV (720p) [Not 24/7]
-https://bozztv.com/cus01/ucur1/Payvand/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="PBCTapeshTV.us@SD",PBC Tapesh TV (720p)
 https://iptv.tapesh.tv/tapesh/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="PBS.us@KCET",PBS KCET
@@ -1690,10 +1378,6 @@ https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?ads.xumo_
 https://wurlrainbowmedia.global.transmit.live/hls/68c49e4709574e8405506cb3/v1/amc_scaresbyshudder_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ScientologyNetwork.us@SD",Scientology Network (1080p)
 https://stream6.scientology.org/master.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ScientologyNetwork.us@KSCNTV",Scientology Network KSCN-TV (1080p)
-https://stream-losangeles.scientology.org/master.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ScientologyNetwork.us@WFTTTV",Scientology Network WFTT-TV (1080p)
-https://stream-tampa.scientology.org/master.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ScreenDreams.us@SD",Screen Dreams (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
 #EXTINF:-1 group-title="US" tvg-id="ScrippsNews.us@SD",Scripps News (1080p)
@@ -1708,16 +1392,6 @@ http://168.196.127.137:6001/play/a04y/index.m3u8
 http://45.5.117.99:8000/play/a0g3/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="SemillitasTV.us@SD",Semillitas TV (480p)
 https://streaming.onnethn.com/SEMILLITAS/index.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ShalomAmerica.us@SD",Shalom TV (720p) [Not 24/7]
-https://livestreamcdn.net:444/ShalomTV/ShalomTV/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ShalomWorld.us@NorthAmerica",Shalom World (1080p)
-https://broadcaster-1.cclouds.in/srt-2/channel2_abr/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ShalomWorld.us@Australia",Shalom World Australia (1080p) [Geo-blocked]
-https://broadcaster-1.cclouds.in/srt-3/channel3_abr/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ShalomWorld.us@Europe",Shalom World Europe (1080p)
-https://broadcaster-1.cclouds.in/srt/channel1_abr/playlist.m3u8
-#EXTINF:-1 group-title="US" tvg-id="ShalomWorldPrayer.us@SD",Shalom World Prayer (1080p)
-https://broadcaster-1.cclouds.in/srt-4/channel4_abr/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ShemarooBollywood.us@SD",Shemaroo Bollywood (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
 #EXTINF:-1 group-title="US" tvg-id="ShemarooBollywood.us@SD",Shemaroo Bollywood (1080p)
