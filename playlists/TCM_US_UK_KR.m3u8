@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/mcislander/testsetc/main/playlists/guide_all.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/kr.xml.gz"
-#EXTINF:-1 group-title="TCM" tvg-id="TCM.us@West",TCM West
+#EXTINF:-1 group-title="TCM" tvg-id="TCMWest.us" tvg-name="TCM West",TCM West
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 group-title="TCM" tvg-id="TCM.us@East",TCM East
+#EXTINF:-1 group-title="TCM" tvg-id="TCMEast.us" tvg-name="TCM East",TCM East
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 group-title="US" tvg-id="6WiseTv.us@SD",6 Wise Tv (720p)
 https://edge.enhdtv.com/8150/index.m3u8
