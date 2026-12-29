@@ -1,7 +1,7 @@
-#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml.gz,https://raw.github.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/kr.xml.gz"
-#EXTINF:-1 group-title="TCM",TCM West
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/mcislander/testsetc/main/playlists/guide_all.xml.gz,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SamsungTVPlus/kr.xml.gz"
+#EXTINF:-1 group-title="TCM" tvg-id="TCM.us@West",TCM West
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 group-title="TCM",TCM East
+#EXTINF:-1 group-title="TCM" tvg-id="TCM.us@East",TCM East
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 group-title="US" tvg-id="6WiseTv.us@SD",6 Wise Tv (720p)
 https://edge.enhdtv.com/8150/index.m3u8
@@ -599,7 +599,7 @@ http://15.204.146.163:8002/play/a00g/index.m3u8
 http://45.186.254.75:8000/play/a0en/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="DungeonTV.us@SD",Dungeon TV (720p)
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
-#EXTINF:-1 group-title="US" tvg-id="E.us@East",E! (1080p)
+#EXTINF:-1 group-title="US" tvg-id="E.us@West",E! West (1080p)
 http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 group-title="US" tvg-id="E.us@East",E! East (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/e/index.m3u8
