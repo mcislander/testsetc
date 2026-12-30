@@ -2760,6 +2760,148 @@ https://matchmaker.live.bidi.net.uk/vs-cmaf-pushb-uk/x=4/i=urn:bbc:pips:service:
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:s4cpbs/iptv_hd_abr_v1.mpd
 #EXTINF:-1 group-title="UK" tvg-id="S4C.uk@SD",S4C (720p) (HEVC) [Geo-blocked]
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:s4cpbs/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 group-title="KR" tvg-id="KBS1TV.kr@SD",KBS 1
+http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
+#EXTINF:-1 group-title="KR" tvg-id="KBS1TV.kr@SD",KBS 1 [2]
+http://141.164.53.195/live/get_channel.php?channel=kbs1
+#EXTINF:-1 group-title="KR" tvg-id="KBS2TV.kr@SD",KBS 2
+http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
+#EXTINF:-1 group-title="KR" tvg-id="KBS2TV.kr@SD",KBS 2 [2]
+http://141.164.53.195/live/get_channel.php?channel=kbs2
+#EXTINF:-1 group-title="KR" tvg-id="SBSTV.kr@SD",SBS
+http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
+#EXTINF:-1 group-title="KR" tvg-id="SBSTV.kr@SD",SBS [2]
+http://141.164.53.195/live/get_channel.php?channel=sbs
+#EXTINF:-1 group-title="KR" tvg-id="MBCTV.kr@SD",MBC
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
+#EXTINF:-1 group-title="KR" tvg-id="MBCTV.kr@SD",MBC [2]
+http://141.164.53.195/live/get_channel.php?channel=mbc
+#EXTINF:-1 group-title="KR" tvg-id="YonhapNewsTV.kr@SD",Yonhap News TV (연합뉴스TV)
+http://141.164.53.195/live/get_channel.php?channel=yonhap
+#EXTINF:-1 group-title="KR" tvg-id="TVChosun.kr@SD",TV Chosun (TV조선)
+http://141.164.53.195/live/get_channel.php?channel=tvchosun
+#EXTINF:-1 group-title="KR" tvg-id="TVChosun.kr@SD",TV Chosun [2] (TV조선)
+http://43.164.132.11/kakaotv/get_channel.php?channel=tvchosun
+#EXTINF:-1 group-title="KR" tvg-id="TVChosun2.kr@SD",TV Chosun 2 (TV조선2)
+http://141.164.53.195/live/get_channel.php?channel=tvchosun2
+#EXTINF:-1 group-title="KR" tvg-id="JTBC.kr@SD",JTBC
+http://141.164.53.195/live/get_channel.php?channel=jtbc
+#EXTINF:-1 group-title="KR" tvg-id="JTBC.kr@SD",JTBC [2]
+http://218.98.50.141:8088/live/JTBC.m3u8
+#EXTINF:-1 group-title="KR" tvg-id="YTN.kr@SD",YTN
+http://141.164.53.195/live/get_channel.php?channel=ytn
+#EXTINF:-1 group-title="KR" tvg-id="YTN.kr@SD",YTN [2]
+http://43.164.132.11/kakaotv/get_channel.php?channel=ytn
+#EXTINF:-1 group-title="KR" tvg-id="tvN.kr@SD",tvN
+http://141.164.53.195/live/get_channel.php?channel=tvn
+#EXTINF:-1 group-title="KR" tvg-id="tvN.kr@SD",tvN [2]
+http://43.164.132.11/kakaotv/get_channel.php?channel=tvn
+#EXTINF:-1 group-title="KR" tvg-id="MBN.kr@SD",MBN
+http://141.164.53.195/live/get_channel.php?channel=mbn
+#EXTINF:-1 group-title="KR" tvg-id="MBN.kr@SD",MBN [2]
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbn
+#EXTINF:-1 group-title="KR" tvg-id="ChannelA.kr@SD",Channel A (채널A)
+http://141.164.53.195/live/get_channel.php?channel=channela
+#EXTINF:-1 group-title="KR" tvg-id="ChannelA.kr@SD",Channel A [2] (채널A)
+http://43.164.132.11/kakaotv/get_channel.php?channel=channela
+#EXTINF:-1 group-title="KR" tvg-id="EBS1TV.kr@SD",EBS 1
+http://141.164.53.195/live/get_channel.php?channel=ebs1
+#EXTINF:-1 group-title="KR" tvg-id="EBS1TV.kr@SD",EBS 1 [2]
+http://43.164.132.11/kakaotv/get_channel.php?channel=ebs1
+#EXTINF:-1 group-title="KR" tvg-id="EBS2TV.kr@SD",EBS 2
+http://43.164.132.11/kakaotv/get_channel.php?channel=ebs2
+#EXTINF:-1 group-title="KR" tvg-id="KBSWorld.kr@SD",KBS World
+http://koreatv.dothome.co.kr/kbsworld.php
+#EXTINF:-1 group-title="KR" tvg-id="KBSStory.kr@SD",KBS Story
+http://koreatv.dothome.co.kr/kbsstory.php
+#EXTINF:-1 group-title="KR" tvg-id="KBSLife.kr@SD",KBS Life
+http://koreatv.dothome.co.kr/kbslife.php
+#EXTINF:-1 group-title="KR" tvg-id="",KBS News (KBS뉴스)
+http://koreatv.dothome.co.kr/kbsnews.php
+#EXTINF:-1 group-title="KR" tvg-id="KBSKids.kr@SD",KBS Kids
+http://koreatv.dothome.co.kr/kbskids.php
+#EXTINF:-1 group-title="KR" tvg-id="",Delicious Guys (맛있는 녀석들)
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_235_DCEF4BAE.m3u8
+#EXTINF:-1 group-title="KR" tvg-id="",I Am a Natural Person (나는 자연인이다)
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_262_03C4258B.m3u8
+#EXTINF:-1 group-title="KR" tvg-id="",City Fishermen (도시어부)
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_261_3638405F.m3u8
+#EXTINF:-1 group-title="KR" tvg-id="",Food Travel (백반기행)
+https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_269_96C359FF.m3u8
+#EXTINF:-1 group-title="KR" tvg-id="OCN.kr@SD",OCN
+http://43.164.132.11/kakaotv/get_channel.php?channel=ocn
+#EXTINF:-1 group-title="KR" tvg-id="OCNMovies.kr@SD",OCN Movies
+http://43.164.132.11/kakaotv/get_channel.php?channel=ocn_movies
+#EXTINF:-1 group-title="KR" tvg-id="OCNMovies2.kr@SD",OCN Movies 2
+http://43.164.132.11/kakaotv/get_channel.php?channel=ocn_movies2
+#EXTINF:-1 group-title="KR" tvg-id="KBSNSports.kr@SD",KBS N Sports (KBS N 스포츠)
+http://43.164.132.11/kakaotv/get_channel.php?channel=kbs_n_sports
+#EXTINF:-1 group-title="KR" tvg-id="MBCSportsPlus.kr@SD",MBC Sports+ (MBC스포츠)
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_sports
+#EXTINF:-1 group-title="KR" tvg-id="MBCOn.kr@SD",MBC ON
+http://43.164.132.11/kakaotv/get_channel.php?channel=mbc_on
+#EXTINF:-1 group-title="KR" tvg-id="SBSSports.kr@SD",SBS Sports (SBS스포츠)
+http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_sports
+#EXTINF:-1 group-title="KR" tvg-id="SBSGolf.kr@SD",SBS Golf (SBS골프)
+http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_golf
+#EXTINF:-1 group-title="KR" tvg-id="SBSPlus.kr@SD",SBS Plus
+http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_plus
+#EXTINF:-1 group-title="KR" tvg-id="JTBCGolf.kr@SD",JTBC Golf (J 골프)
+http://43.164.132.11/kakaotv/get_channel.php?channel=j_golf
+#EXTINF:-1 group-title="KR" tvg-id="JTBCGolfSports.kr@SD",JTBC Golf & Sports (JTBC 3)
+http://43.164.132.11/kakaotv/get_channel.php?channel=jtbc3
+#EXTINF:-1 group-title="KR" tvg-id="SPOTV.kr@SD",SPOTV
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv
+#EXTINF:-1 group-title="KR" tvg-id="SPOTV2.kr@SD",SPOTV 2
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv2
+#EXTINF:-1 group-title="KR" tvg-id="SPOTVPrime.kr@SD",SPOTV Prime
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime
+#EXTINF:-1 group-title="KR" tvg-id="",SPOTV Prime 1
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime1
+#EXTINF:-1 group-title="KR" tvg-id="",SPOTV Prime 2
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime2
+#EXTINF:-1 group-title="KR" tvg-id="",SPOTV Golf & Health
+http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_golf_health
+#EXTINF:-1 group-title="KR" tvg-id="ENA.kr@SD",ENA
+http://43.164.132.11/kakaotv/get_channel.php?channel=ena
+#EXTINF:-1 group-title="KR" tvg-id="",iHQ
+http://43.164.132.11/kakaotv/get_channel.php?channel=ihq
+#EXTINF:-1 group-title="KR" tvg-id="tvNSports.kr@SD",tvN Sports
+http://43.164.132.11/kakaotv/get_channel.php?channel=tvn_sports
+#EXTINF:-1 group-title="KR" tvg-id="tvNShow.kr@SD",tvN Show
+http://43.164.132.11/kakaotv/get_channel.php?channel=tvn_show
+#EXTINF:-1 group-title="KR" tvg-id="skySports.kr@SD",skySports (스카이스포츠)
+http://43.164.132.11/kakaotv/get_channel.php?channel=sky_sports
+#EXTINF:-1 group-title="KR" tvg-id="ChunghwaTV.kr@SD",Chunghwa TV (중화TV)
+http://43.164.132.11/kakaotv/get_channel.php?channel=chunghwa_tv
+#EXTINF:-1 group-title="KR" tvg-id="FishingTV.kr@SD",Fishing TV (낚시TV)
+http://43.164.132.11/kakaotv/get_channel.php?channel=fishing_tv
+#EXTINF:-1 group-title="KR" tvg-id="EChannel.kr@SD",E Channel (E채널)
+http://43.164.132.11/kakaotv/get_channel.php?channel=channel_e
+#EXTINF:-1 group-title="KR" tvg-id="BadukTV.kr@SD",Baduk TV (바둑TV)
+http://43.164.132.11/kakaotv/get_channel.php?channel=baduk_tv
+#EXTINF:-1 group-title="KR" tvg-id="BilliardsTV.kr@SD",Billiards TV (빌리어즈TV)
+http://43.164.132.11/kakaotv/get_channel.php?channel=billiards_tv
+#EXTINF:-1 group-title="KR" tvg-id="HyundaiHomeShopping.kr@SD",Hyundai Home Shopping (현대홈쇼핑)
+http://43.164.132.11/kakaotv/get_channel.php?channel=hyundai_homeshopping
+#EXTINF:-1 group-title="KR" tvg-id="CPBC.kr@SD",Catholic Peace TV (가톨릭평화방송)
+http://43.164.132.11/kakaotv/get_channel.php?channel=catholic_peace_tv
+#EXTINF:-1 group-title="KR" tvg-id="BBSTV.kr@SD",BBS Buddhist Broadcasting (불교방송)
+http://43.164.132.11/kakaotv/get_channel.php?channel=buddhist_tv
+#EXTINF:-1 group-title="KR" tvg-id="PpoyoTV.kr@SD",Ppoyo TV (뽀요TV)
+http://43.164.132.11/kakaotv/get_channel.php?channel=pororo_tv
+#EXTINF:-1 group-title="KR" tvg-id="Tooniverse.kr@SD",Tooniverse (투니버스)
+http://43.164.132.11/kakaotv/get_channel.php?channel=tooniverse
+#EXTINF:-1 group-title="KR" tvg-id="BrainTV.kr@SD",Brain TV (브레인TV)
+http://43.164.132.11/kakaotv/get_channel.php?channel=brain_tv
+#EXTINF:-1 group-title="KR" tvg-id="",Nat Geo Wild Korea
+http://43.164.132.11/kakaotv/get_channel.php?channel=nat_geo_wild
+#EXTINF:-1 group-title="KR" tvg-id="HistoryKorea.kr@SD",History Korea (히스토리)
+http://43.164.132.11/kakaotv/get_channel.php?channel=history
+#EXTINF:-1 group-title="KR" tvg-id="iNET.kr@SD",iNET
+http://43.164.132.11/kakaotv/get_channel.php?channel=inet
+#EXTINF:-1 group-title="KR" tvg-id="",Kids TV (어린이TV)
+http://43.164.132.11/kakaotv/get_channel.php?channel=kids_tv
 #EXTINF:-1 group-title="KR" tvg-id="ABN.kr@SD",ABN TV (720p)
 https://vod2.abn.co.kr/IPHONE/abn.m3u8
 #EXTINF:-1 group-title="KR" tvg-id="ArirangRadio.kr@SD",Arirang Radio (720p)
